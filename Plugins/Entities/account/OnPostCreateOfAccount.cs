@@ -29,7 +29,7 @@ namespace Plugins.account
                 Guid cstId = cstService.CreateCST(clientId, clientName, staffRef);
 
                 cstService.LinkClientToCST(clientId, cstId);
-                //Hello git
+                //Hello
             }
         }
     }
