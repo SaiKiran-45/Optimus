@@ -1,0 +1,7 @@
+﻿.vs/
+.vs_backup/
+bin/
+obj/
+packages/
+*.user
+*.suo
