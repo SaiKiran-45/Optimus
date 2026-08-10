@@ -106,6 +106,7 @@
     <Compile Include="Managers\AccessManager.cs" />
     <Compile Include="Services\AppointmentAccessService.cs" />
     <Compile Include="Services\AppointmentService.cs" />
+    <Compile Include="Services\ClientService.cs" />
     <Compile Include="Services\CSTMemberService.cs" />
     <Compile Include="Services\CSTService.cs" />
     <Compile Include="Services\EntitlementService.cs" />

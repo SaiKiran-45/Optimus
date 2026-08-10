@@ -68,7 +68,7 @@ namespace Plugins.Services
             return Service.RetrieveMultiple(query);
         }
 
-        public bool IsMemberofResponsibilityTeam(Guid teamId, Guid userId)
+        public bool IsMemberOfResponsibilityTeam(Guid teamId, Guid userId)
         {
             var members = GetResponsibilityTeamMembers(teamId);
             foreach (var member in members.Entities)

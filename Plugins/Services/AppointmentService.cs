@@ -27,7 +27,7 @@ namespace Plugins.Services
         {
             var appointmentQuery = new QueryExpression(appointmentEntity)
             {
-                ColumnSet = new ColumnSet(false)
+                ColumnSet = new ColumnSet("optimus_securityclassification", "optimus_client", "optimus_countryterritory")
             };
 
             var clientLink = appointmentQuery.AddLink(clientEntity, clientLookupOfAppointment, clientPrimaryKey);
