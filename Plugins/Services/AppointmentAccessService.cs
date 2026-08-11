@@ -152,6 +152,5 @@ namespace Plugins.Services
                 TracingService.Trace($"CST Member {cstMember.Id} should not have access to Appointment {appointment.Id}");
             }
         }
-
     }
 }
